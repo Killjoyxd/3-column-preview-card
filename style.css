@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --gold-500: hsl(31, 77%, 52%);
+  --cyan-800: hsl(184, 100%, 22%);
+  --green-950: hsl(179, 100%, 13%);
+
+  --para-whi: hsla(0, 0%, 100%, 0.75);
+  --gray-bhb: hsl(0, 0%, 95%);
+
+  --font-size: 15px;
+  --small-fw: 400;
+  --big-fw: 700;
+
+  --small-font: "Lexend Deca", sans-serif;
+  --big-font: "Big Shoulders", sans-serif;
+
+  --fontsize-link: 0.6875rem;
+  --font-color: hsl(228, 45%, 44%);
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.5rem;
+  background-color: var(--gray-bhb);
+  font-size: var(--font-size);
+  font: var(--small-font);
+  overflow: hidden;
+}
+.main {
+  max-width: 960px;
+  width: 100%;
+  border-radius: var(--font-size);
+  display: flex;
+  overflow: hidden;
+}
+img {
+  width: 4rem;
+  height: auto;
+  display: block;
+}
+.sedan,
+.suv,
+.lux {
+  padding: 3rem 2.5rem;
+  flex: 1;
+}
+.sedan {
+  background-color: var(--gold-500);
+  border-top-left-radius: var(--font-size);
+  border-bottom-left-radius: var(--font-size);
+}
+.suv {
+  background-color: var(--cyan-800);
+}
+.lux {
+  background-color: var(--green-950);
+  border-top-right-radius: var(--font-size);
+  border-bottom-right-radius: var(--font-size);
+}
+h1 {
+  color: var(--gray-bhb);
+  font-weight: var(--small-fw);
+  font-family: var(--big-font);
+  margin-top: 2.5rem;
+  font-size: 2rem;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 0.05rem;
+}
+a {
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 100px;
+  font-family: var(--small-font);
+  font-size: var(--font-size);
+  font-weight: 400;
+  text-decoration: none;
+  border: 2px solid var(--gray-bhb);
+  background-color: var(--gray-bhb);
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+a:hover {
+  background-color: transparent;
+  color: var(--para-whi);
+  border-color: var(--para-whi);
+}
+p {
+  color: var(--para-whi);
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  font-family: var(--small-font);
+  font-weight: var(--small-fw);
+  line-height: 2;
+  flex-grow: 1;
+  margin-bottom: 4.5rem;
+}
+.b1 {
+  color: var(--gold-500);
+}
+.b2 {
+  color: var(--cyan-800);
+}
+.b3 {
+  color: var(--green-950);
+}
+@media (max-width: 800px) {
+  body {
+    padding: 3rem 1rem;
+    overflow: visible;
+  }
+
+  .main {
+    flex-direction: column;
+    border-radius: var(--font-size);
+    max-width: 420px;
+  }
+
+  .sedan {
+    border-top-left-radius: var(--font-size);
+    border-top-right-radius: var(--font-size);
+    border-bottom-left-radius: 0;
+  }
+
+  .lux {
+    border-bottom-left-radius: var(--font-size);
+    border-bottom-right-radius: var(--font-size);
+    border-top-right-radius: 0;
+  }
+
+  .sedan,
+  .suv,
+  .lux {
+    padding: 3rem 2rem;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+  }
+}
